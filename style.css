@@ -38,10 +38,11 @@ body{
 .container{
     width: 470px;
     height: min-content;
-    background-color: rgb(230, 237, 246);
+    background-color: rgb(90, 112, 143);
     border-radius: 12px;
     padding: 28px;
     border: 3px solid black;
+    box-shadow: 0 8px 16px 0 black;
 }
 
 .search-box{
@@ -56,7 +57,7 @@ body{
     font-size:x-large;
     text-transform: capitalize;
     color: #000;
-    background-color: #e6f5fb;
+    background-color: #b7d3de;
     padding: 8px 10px;
     border-radius: 14px;
 }
@@ -149,7 +150,7 @@ body{
 
 .location-not-found h1{
     font-size: 20px;
-    color: #6b6b6b;
+    color: #171515;
     margin-block-end: 15px;
 }
 .location-not-found img{

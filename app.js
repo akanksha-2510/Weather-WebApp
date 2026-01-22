@@ -6,9 +6,7 @@ const temperature = document.querySelector('.temperature');
 const description = document.querySelector('.description');
 const humidity = document.getElementById('humidity');
 const wind_speed = document.getElementById('wind-speed');
-
 const location_not_found = document.querySelector('.location-not-found');
-
 const weather_body = document.querySelector('.weather-body');
 
 
@@ -16,7 +14,6 @@ async function checkWeather(city){
     const api_key = "de124c500df545ed8ed258375e15011d";
     const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${api_key}`;
 
-    // const weather_data = await fetch(`${url}`).then(response => response.json());
 const response = await fetch(url);
 const data = await response.json();
 
@@ -27,7 +24,6 @@ const data = await response.json();
         return;
     }
 
-    console.log("run");
     location_not_found.style.display = "none";
     weather_body.style.display = "flex";
     temperature.innerHTML = `${Math.round(data.main.temp - 273.15)}°C`;
